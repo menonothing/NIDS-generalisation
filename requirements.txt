@@ -1,0 +1,12 @@
+# Inferred from notebook imports and exports. Original versions unknown.
+jupyterlab
+ipykernel
+numpy
+pandas
+pyarrow
+matplotlib
+seaborn
+scikit-learn
+xgboost
+joblib
+openpyxl
